@@ -1,0 +1,48 @@
+body{
+    background-color: pink;
+}
+
+p{
+    text-align: center;
+    margin-top: 250px;
+    font-size: 50px;
+}
+
+textarea{
+    margin: auto;
+    display: block;
+    margin-top: 50px;
+    font: 50px;
+    height: 100px;
+    width: 500px;
+    text-align: center;
+    padding-top: 50px;
+    font-size: 25px;
+}
+
+.container-gambar{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 20vh;
+}
+
+.container-gambar2{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 30vh;
+}
+
+.container-buttons{
+  display: flex;
+  gap: 10px;
+  justify-content: center;  /* tengah horizontal */
+  align-items: center;      /* tengah vertikal */
+}
+
+button{
+  width: 150px;
+  height: 70px;
+  font-size: 16px;
+}
